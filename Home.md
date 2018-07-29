@@ -8,6 +8,7 @@ dependencies {<br>
  implementation 'com.manager.font.fontlibreryigb:fontmanager:0.0.4'
  <br>
 }
+![](https://www.dropbox.com/s/yojht1gja5y8umr/Screenshot_20180729-140250.png?dl=0)
 
 ### Usage
  load icon using the library
@@ -20,6 +21,7 @@ dependencies {<br>
   load icon using name fonts<br>
 ` JGBFontAwesomeManager.setTextViewFontAwesomeBrands(tv_icon_three,this).setText("Camera")`
 ***
+
 
 ## Licence
 
