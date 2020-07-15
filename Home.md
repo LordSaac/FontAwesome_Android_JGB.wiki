@@ -1,9 +1,9 @@
- # Font Manager 1.0.1
+ # Font Manager 1.0.5
 
 ### Dependency
 
 dependencies {<br>
-` implementation 'com.manager.font.fontlibreryigb:fontmanager:1.0.1'`
+` implementation 'com.manager.font.fontlibreryigb:fontmanager:1.0.5'`
  <br>
 }
 
